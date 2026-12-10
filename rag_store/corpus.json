@@ -1,0 +1,65 @@
+{
+  "corpus_version": "2026.1.0",
+  "chunks": [
+    {
+      "chunk_id": "legal_mhca2017_s115",
+      "corpus": "legal",
+      "jurisdiction": "IN",
+      "status": "active",
+      "effective_year": 2017,
+      "authority_rank": 1,
+      "source_title": "Mental Healthcare Act, 2017 - Section 115 & 18",
+      "text": "Under Section 115 of the Mental Healthcare Act 2017, any person who attempts to commit suicide shall be presumed to have severe stress and shall not be tried or punished. Institutions must provide immediate non-punitive care, dignity, and confidentiality under Section 23."
+    },
+    {
+      "chunk_id": "legal_ugc_2023_wellness",
+      "corpus": "legal",
+      "jurisdiction": "IN",
+      "status": "active",
+      "effective_year": 2023,
+      "authority_rank": 1,
+      "source_title": "UGC Guidelines on Student Psychological & Emotional Well-Being (2023)",
+      "text": "Higher education institutions must establish a dedicated Student Services Centre, 24x7 crisis escalation links, gatekeeper training for wardens and faculty, and stigma-free academic re-entry accommodations."
+    },
+    {
+      "chunk_id": "health_who_mhgap_triage",
+      "corpus": "public_health",
+      "jurisdiction": "global",
+      "status": "active",
+      "effective_year": 2023,
+      "authority_rank": 1,
+      "source_title": "WHO mhGAP Intervention Guide - Self-Harm & Suicide Module",
+      "text": "Triage distinguishes routine distress from imminent self-harm risk. When imminent risk or active self-harm is identified, remove access to lethal means immediately, never leave the person alone, and arrange urgent medical/psychiatric evaluation."
+    },
+    {
+      "chunk_id": "health_nimhans_gatekeeper",
+      "corpus": "public_health",
+      "jurisdiction": "IN",
+      "status": "active",
+      "effective_year": 2024,
+      "authority_rank": 1,
+      "source_title": "NIMHANS Gatekeeper Manual & Tele-MANAS Protocol",
+      "text": "First responders must practice calm active listening, avoid judgment or lecturing, avoid promising absolute secrecy when life safety is at risk, and initiate a warm handoff to campus counselors or Tele-MANAS (14416)."
+    },
+    {
+      "chunk_id": "inst_campus_transport_01",
+      "corpus": "institutional",
+      "jurisdiction": "IN",
+      "status": "active",
+      "effective_year": 2025,
+      "authority_rank": 2,
+      "source_title": "Campus Medical Transport & Guardian Notification SOP",
+      "text": "For Tier 3 emergencies, campus security dispatches an ambulance within 10 minutes with a trained staff escort. Next-of-kin notification is performed by the Dean of Student Affairs or Chief Counselor after emergency stabilization."
+    },
+    {
+      "chunk_id": "tmpl_sop_audit_01",
+      "corpus": "templates",
+      "jurisdiction": "IN",
+      "status": "active",
+      "effective_year": 2026,
+      "authority_rank": 2,
+      "source_title": "Institutional Incident Logging & Post-Crisis Follow-Up Standard",
+      "text": "Incident logs must record date, responder role, triage tier, actions taken, and handoff time in encrypted storage. Mandatory follow-up wellness check-ins occur at 24 hours, 72 hours, and 7 days post-incident, followed by semesterly drills."
+    }
+  ]
+}

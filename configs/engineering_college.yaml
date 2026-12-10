@@ -1,0 +1,13 @@
+institution_id: "nri_eng_hyd_01"
+profile_version: "v2026.1"
+dynamic_values:
+  college_name: "NRI Institute of Technology, Hyderabad"
+  campus_counseling_phone: "+91-40-2345-6789"
+  warden_on_call_roster: "Hostel Duty Officer (+91-98490-11223)"
+  nearest_emergency_hospital: "Apollo Emergency Care, Kukatpally (3.2 km)"
+  national_helpline: "Tele-MANAS 14416 / 1800-891-4416"
+  emergency_dispatch: "112"
+  approving_authority: "Dean of Student Affairs & Campus Wellness Committee"
+  effective_date: "2026-12-10"
+policy_overrides:
+  allow_skip_imminent_escalation: false
